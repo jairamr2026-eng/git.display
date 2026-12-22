@@ -1,139 +1,83 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:08070D,38:25133D,72:654981,100:85F3FF&text=JAIRAM%20R&fontColor=F4F0FA&fontFace=Orbitron&fontSize=58&fontAlignY=38&desc=CODE%20%2F%20CURIOSITY%20%2F%20COSMIC%20IDEAS&descSize=15&descAlignY=61&animation=fadeIn" width="100%" alt="Jairam R — Singularity Observatory developer profile banner" />
+# ⚡ Hey, I'm Jairam R
 
-<p><code>SOFTWARE ENGINEERING</code> &nbsp; / &nbsp; <code>AI SYSTEMS</code> &nbsp; / &nbsp; <code>DATA EXPLORATION</code></p>
+**Data Science Student by Curriculum · Serial Prototype Builder by Habit**
 
-[ `01 — PROFILE` ](#01--observer-log) &nbsp; · &nbsp; [ `02 — WORK` ](#02--active-orbits) &nbsp; · &nbsp; [ `03 — STACK` ](#03--instrument-panel) &nbsp; · &nbsp; [ `05 — SIGNAL` ](#05--find-me)
+*Turning curious questions, messy datasets, and late-night ideas into live software.*
+
+[Main Hub (`@jairamr2026-eng`)](https://github.com/jairamr2026-eng) · [Project Lab (`@jairam200926-gif`)](https://github.com/jairam200926-gif)
 
 </div>
 
 ---
 
-## 01 / Observer log
+I'm pursuing an **Integrated M.Sc. in Data Science at VIT Vellore**, building at the intersection of **quantitative finance, full-stack web apps, and practical AI**. Whether it's making stock backtesting intuitive, designing emergency micro-credit guardrails for gig workers, or nudging AI workloads toward lower carbon emissions, I love shipping tools that solve concrete problems fast.
 
-> **JAIRAM R** — developer in progress. I turn curious questions into practical software, and explore the space where AI, data, and useful products meet.
+```python
+class JairamR:
+    role = "Integrated M.Sc. Data Science @ VIT Vellore"
+    orbits = ["@jairamr2026-eng", "@jairam200926-gif"]
+    builds = ["Quant Trading Tools", "Fintech Prototypes", "AI Web Apps"]
+    motto = ("spot problem", "build fast", "break things", "ship cleaner")
 
-<details>
-<summary><b>Open the full field note</b></summary>
-
-<br />
-
-```text
-CURRENT TRAJECTORY
-  build      full-stack applications and dependable tools
-  explore    artificial intelligence and automation
-  measure    data science and quantitative analysis
-  contribute open-source projects and shared knowledge
+    def status(self) -> str:
+        return "Caffeine + Python + TypeScript -> turning ideas into live URLs."
 ```
 
-</details>
-
-<br />
-
-<div align="center">
-
-<a href="https://github.com/jairamr2026-eng?tab=repositories"><img alt="Browse primary repositories" src="https://img.shields.io/badge/01_PRIMARY_ORBIT-12101C?style=for-the-badge&logo=github&logoColor=85F3FF&labelColor=12101C" /></a>
-<a href="https://github.com/jairam200926-gif?tab=repositories"><img alt="Browse second GitHub profile repositories" src="https://img.shields.io/badge/02_SECOND_ORBIT-12101C?style=for-the-badge&logo=github&logoColor=C7A6FF&labelColor=12101C" /></a>
-
-</div>
-
 ---
 
-## 02 / Active orbits
+### 🚀 Featured Builds *(across both GitHub orbits)*
 
-Projects currently emitting the strongest signal.
-
-<div align="center">
-
-<a href="https://github.com/jairam200926-gif/REDLINE-QUANT-"><img width="48%" alt="Open REDLINE QUANT repository" src="https://github-readme-stats.vercel.app/api/pin/?username=jairam200926-gif&repo=REDLINE-QUANT-&bg_color=090810&title_color=85F3FF&text_color=E8E4F2&icon_color=FFB86B&border_color=563A72&border_radius=8" /></a>
-<a href="https://github.com/jairamr2026-eng/Power_House_AI-04"><img width="48%" alt="Open Power House AI repository" src="https://github-readme-stats.vercel.app/api/pin/?username=jairamr2026-eng&repo=Power_House_AI-04&bg_color=090810&title_color=85F3FF&text_color=E8E4F2&icon_color=FFB86B&border_color=563A72&border_radius=8" /></a>
-
-</div>
+| Project | The Problem It Tackles | Links |
+| :--- | :--- | :--- |
+| **REDLINE-QUANT-** | Makes Indian & US stock analysis approachable with live TradingView-ready charts, technical indicators, and a strategy backtest terminal. | [Repo](https://github.com/jairam200926-gif/REDLINE-QUANT-) · [Live App](https://redline-quant-1.onrender.com) |
+| **GigShield01** | Gives gig-economy platforms an embedded ₹50–₹100 emergency micro-credit flow restricted to essentials via Trust Scores and QR checks. | [Repo](https://github.com/jairam200926-gif/GigShield01) |
+| **Power_House_AI-04** | *CarbonShield Companion* — empowers employees to execute AI workloads with lower carbon emissions while earning Green Points. | [Repo](https://github.com/jairamr2026-eng/Power_House_AI-04) |
+| **Data-analysis-in-trading** | Interactive algorithmic trading lab featuring SMA crossover backtesting, risk analytics, Plotly visuals, and live paper trading. | [Repo](https://github.com/jairam200926-gif/Data-analysis-in-trading) · [Live App](https://quant-trading-system01.streamlit.app/) |
 
 <details>
-<summary><b>Browse both repositories in list view</b></summary>
+<summary><b>🧪 Bonus experiments in the lab (click to expand)</b></summary>
 
-<br />
-
-- [REDLINE-QUANT-](https://github.com/jairam200926-gif/REDLINE-QUANT-) — on `jairam200926-gif`
-- [Power_House_AI-04](https://github.com/jairamr2026-eng/Power_House_AI-04) — on `jairamr2026-eng`
-- [All primary repositories](https://github.com/jairamr2026-eng?tab=repositories)
-- [All repositories on the second profile](https://github.com/jairam200926-gif?tab=repositories)
+- **[TESLA_WEB_DEVELOPMENT](https://github.com/jairam200926-gif/TESLA_WEB_DEVELOPMENT)** — 3D React & Three.js developer portfolio complete with a Supabase-backed admin inquiry dashboard.
+- **[youtube-downloader-app](https://github.com/jairam200926-gif/youtube-downloader-app)** — Sleek Python & CustomTkinter desktop utility for 4K video/audio downloads with smart thumbnail previews.
 
 </details>
 
 ---
 
-## 03 / Instrument panel
+### 🧰 Engineering Toolbox
 
-<div align="center">
+| Layer | Tools I Reach For |
+| :--- | :--- |
+| **Languages** | `Python` · `TypeScript` · `JavaScript` · `C` · `HTML` · `CSS` |
+| **Frontend & Viz** | `React` · `Next.js` · `Vite` · `Tailwind CSS` · `Streamlit` · `Plotly` · `Recharts` |
+| **Backend & Data** | `FastAPI` · `Node.js` · `Pandas` · `NumPy` · `yFinance` · `MongoDB` · `PostgreSQL` · `Supabase` |
+| **Ship & Iterate** | `Git` · `GitHub` · `Jupyter` · `Render` · `Vercel` |
 
-| LANGUAGE SIGNALS | BUILD SURFACE | SYSTEMS |
-| :-- | :-- | :-- |
-| Python · C · JavaScript · TypeScript | HTML · CSS · React · Vite | FastAPI · Supabase · Git |
+---
 
-</div>
+### 🔭 Currently Exploring
+
+- **Quant & Market Analytics** — cleaner backtesting loops, signal validation, and portfolio risk metrics
+- **Applied AI & Sustainability** — intelligent assistants, voice interfaces, and carbon-aware AI workflows
+- **Full-Stack Craft** — taking hackathon concepts all the way from sketch to deployed URL
 
 <details>
-<summary><b>Expand the tool map</b></summary>
+<summary><b>⚡ How I build (the short version)</b></summary>
 
-<br />
-
-<div align="center">
-
-<img alt="Python, C, JavaScript, TypeScript" src="https://skillicons.dev/icons?i=python,c,js,ts&theme=dark" />
-<br />
-<img alt="HTML, CSS, React, Vite" src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" />
-<br />
-<img alt="FastAPI, Supabase, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=fastapi,supabase,git,github,vscode&theme=dark" />
-
-</div>
+1. Start with a real annoyance or curiosity worth testing.
+2. Ship the smallest working prototype before over-engineering it.
+3. Break edge cases on purpose, polish the UX, and deploy.
+4. Document what worked so future-me doesn't get confused.
 
 </details>
 
 ---
 
-## 04 / Telemetry
+### 📡 Two Profiles, One Builder — Let's Collaborate!
 
-<details>
-<summary><b>Reveal GitHub activity</b></summary>
+- **Primary Hub:** [@jairamr2026-eng](https://github.com/jairamr2026-eng) *(AI systems & latest full-stack builds)*
+- **Project Lab:** [@jairam200926-gif](https://github.com/jairam200926-gif) *(quant trading, fintech prototypes & earlier experiments)*
 
-<br />
-
-<div align="center">
-
-<img width="49%" alt="GitHub contribution statistics" src="https://github-readme-stats.vercel.app/api?username=jairamr2026-eng&show_icons=true&bg_color=090810&title_color=85F3FF&text_color=E8E4F2&icon_color=FFB86B&border_color=563A72&border_radius=8&rank_icon=github" />
-<img width="49%" alt="Most used languages on GitHub" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jairamr2026-eng&layout=compact&bg_color=090810&title_color=85F3FF&text_color=E8E4F2&border_color=563A72&border_radius=8" />
-<br /><br />
-<img width="72%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=jairamr2026-eng&background=090810&border=563A72&ring=FFB86B&fire=FFB86B&currStreakLabel=85F3FF&sideLabels=85F3FF&dates=A8A2B4&currStreakNum=E8E4F2&sideNums=E8E4F2&border_radius=8" />
-
-</div>
-
-</details>
-
-<details>
-<summary><b>Trace the contribution path</b></summary>
-
-<br />
-
-<div align="center">
-<img width="100%" alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake-dark.svg" />
-</div>
-
-</details>
-
----
-
-## 05 / Find me
-
-<div align="center">
-
-[PRIMARY PROFILE ↗](https://github.com/jairamr2026-eng) &nbsp; · &nbsp; [SECOND PROFILE ↗](https://github.com/jairam200926-gif) &nbsp; · &nbsp; [PROJECTS ↗](https://github.com/jairamr2026-eng?tab=repositories)
-
-<br />
-
-`BUILD WITH CURIOSITY. FOLLOW THE SIGNAL.`
-
-</div>
-
+Got a weird dataset, a hackathon brainstorm, or an open-source repo that needs another builder? **Star a project, open an issue, or send a PR — always down to build something cool together.**
