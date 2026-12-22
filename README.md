@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./singularity-observatory.svg" width="100%" alt="Singularity Observatory: a black hole with orbit lines, labelled Jairam R — developer field notes" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:08070D,35:25133D,70:654981,100:85F3FF&text=JAIRAM%20R&fontColor=F4F0FA&fontSize=68&fontAlignY=40&desc=SINGULARITY%20OBSERVATORY%20%7C%20SOFTWARE%20%7C%20AI%20%7C%20DATA&descSize=15&descAlignY=67&animation=fadeIn" width="100%" alt="Jairam R — Singularity Observatory developer profile banner" />
 
 <br />
 
