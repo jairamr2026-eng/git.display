@@ -5,7 +5,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:450000,100:FF2020&text=JAIRAM%20R&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=58&animation=fadeIn" />
 
 <!-- RED TYPING ANIMATION -->
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2500&pause=900&color=FF3030&background=0D0D0D&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile!;Building+AI-powered+applications;Exploring+Data+Science;Creating+projects+that+solve+problems" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2500&pause=900&color=FF3030&background=0D0D0D&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile!;VIBE+CODER;Exploring+Data+Science;Creating+projects+that+solve+problems" />
 
 <br/><br/>
 
