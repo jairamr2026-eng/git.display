@@ -1,17 +1,20 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050A18,50:123C69,100:00D4FF&text=JAIRAM%20R&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=58&animation=fadeIn" />
+<!-- BLACK AND RED ANIMATED HEADER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:050505,50:450000,100:FF2020&text=JAIRAM%20R&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descAlignY=58&animation=fadeIn" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Building+AI-powered+applications;Exploring+Data+Science;Creating+projects+that+solve+problems" />
+<!-- RED TYPING ANIMATION -->
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=2500&pause=900&color=FF3030&background=0D0D0D&center=true&vCenter=true&width=750&lines=Welcome+to+my+GitHub+profile!;Building+AI-powered+applications;Exploring+Data+Science;Creating+projects+that+solve+problems" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/jairamr2026-eng">
-  <img src="https://img.shields.io/badge/GitHub-Profile-00D4FF?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-Profile-FF3030?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"/>
 </a>
+
 <a href="https://github.com/jairamr2026-eng?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore-Projects-7B61FF?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Explore-Projects-FF3030?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"/>
 </a>
 
 </div>
@@ -58,11 +61,11 @@
 <div align="center">
 
 <a href="https://github.com/jairam200926-gif/REDLINE-QUANT-">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jairam200926-gif&repo=REDLINE-QUANT-&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jairam200926-gif&repo=REDLINE-QUANT-&bg_color=0D0D0D&title_color=FF3030&text_color=EAEAEA&icon_color=FF3030&border_color=7F1D1D&hide_border=true" />
 </a>
 
 <a href="https://github.com/jairamr2026-eng/Power_House_AI-04">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jairamr2026-eng&repo=Power_House_AI-04&theme=tokyonight&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=jairamr2026-eng&repo=Power_House_AI-04&bg_color=0D0D0D&title_color=FF3030&text_color=EAEAEA&icon_color=FF3030&border_color=7F1D1D&hide_border=true" />
 </a>
 
 </div>
@@ -70,7 +73,7 @@
 <div align="center">
 
 <a href="https://github.com/aaravbangsmetal/daVinci">
-  <img src="https://img.shields.io/badge/Explore-daVinci%20Open%20Source-00D4FF?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/Explore-daVinci%20Open%20Source-FF3030?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0D0D"/>
 </a>
 
 </div>
@@ -106,13 +109,13 @@ Building web applications using React, FastAPI and Supabase.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jairamr2026-eng&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jairamr2026-eng&show_icons=true&bg_color=0D0D0D&title_color=FF3030&text_color=EAEAEA&icon_color=FF3030&hide_border=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jairamr2026-eng&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jairamr2026-eng&layout=compact&bg_color=0D0D0D&title_color=FF3030&text_color=EAEAEA&icon_color=FF3030&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=jairamr2026-eng&theme=tokyonight&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=jairamr2026-eng&background=0D0D0D&ring=FF3030&fire=FF3030&currStreakLabel=FF3030&currStreakNum=FFFFFF&sideNums=FF5555&sideLabels=CCCCCC&dates=777777&hide_border=true" />
 
 </div>
 
@@ -125,7 +128,7 @@ Building web applications using React, FastAPI and Supabase.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake.svg" />
+  <img alt="Red contribution snake animation" src="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake.svg" />
 </picture>
 
 </div>
@@ -137,17 +140,17 @@ Building web applications using React, FastAPI and Supabase.
 <div align="center">
 
 <a href="https://github.com/jairamr2026-eng">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow%20Me-FF3030?style=for-the-badge&logo=github&labelColor=0D0D0D"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=jairamr2026-eng&label=PROFILE%20VIEWS&color=00D4FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=jairamr2026-eng&label=PROFILE%20VIEWS&color=FF3030&style=for-the-badge" />
 
 <br/><br/>
 
 ### ✨ BUILD • LEARN • CREATE • REPEAT
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:050A18&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2020,50:450000,100:050505&height=120&section=footer"/>
 
 </div>
