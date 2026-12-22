@@ -7,7 +7,7 @@
 
 <br/>
 
-<a href="https://github.com/jairamr2026-eng">
+<a href="https://github.com/jairam200926-gif">
 <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
 </a>
 
