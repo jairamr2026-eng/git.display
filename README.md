@@ -121,17 +121,31 @@ Building web applications using React, FastAPI and Supabase.
 
 ---
 
+
 ## 🐍 My Contribution Journey
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake.svg" />
-  <img alt="Red contribution snake animation" src="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake.svg" />
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake-dark.svg"
+  />
+
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake.svg"
+  />
+
+  <img
+    alt="GitHub contribution snake animation"
+    src="https://raw.githubusercontent.com/jairamr2026-eng/jairamr2026-eng/output/github-contribution-grid-snake.svg"
+    width="100%"
+  />
 </picture>
 
 </div>
+
 
 ---
 
