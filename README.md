@@ -1,14 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=240&color=0:08070D,35:25133D,70:654981,100:85F3FF&text=JAIRAM%20R&fontColor=F4F0FA&fontSize=68&fontAlignY=40&desc=SINGULARITY%20OBSERVATORY%20%7C%20SOFTWARE%20%7C%20AI%20%7C%20DATA&descSize=15&descAlignY=67&animation=fadeIn" width="100%" alt="Jairam R — Singularity Observatory developer profile banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:08070D,38:25133D,72:654981,100:85F3FF&text=JAIRAM%20R&fontColor=F4F0FA&fontFace=Orbitron&fontSize=58&fontAlignY=38&desc=CODE%20%2F%20CURIOSITY%20%2F%20COSMIC%20IDEAS&descSize=15&descAlignY=61&animation=fadeIn" width="100%" alt="Jairam R — Singularity Observatory developer profile banner" />
 
-<br />
+<p><code>SOFTWARE ENGINEERING</code> &nbsp; / &nbsp; <code>AI SYSTEMS</code> &nbsp; / &nbsp; <code>DATA EXPLORATION</code></p>
 
-`SOFTWARE ENGINEERING` &nbsp; / &nbsp; `AI SYSTEMS` &nbsp; / &nbsp; `DATA EXPLORATION`
-
-<br /><br />
-
-[ `01 — PROFILE` ](#01--observer-log) &nbsp; · &nbsp; [ `02 — WORK` ](#02--active-orbits) &nbsp; · &nbsp; [ `03 — STACK` ](#03--instrument-panel) &nbsp; · &nbsp; [ `04 — SIGNAL` ](#04--find-me)
+[ `01 — PROFILE` ](#01--observer-log) &nbsp; · &nbsp; [ `02 — WORK` ](#02--active-orbits) &nbsp; · &nbsp; [ `03 — STACK` ](#03--instrument-panel) &nbsp; · &nbsp; [ `05 — SIGNAL` ](#05--find-me)
 
 </div>
 
@@ -140,3 +136,4 @@ Projects currently emitting the strongest signal.
 `BUILD WITH CURIOSITY. FOLLOW THE SIGNAL.`
 
 </div>
+
